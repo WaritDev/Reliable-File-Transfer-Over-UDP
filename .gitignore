@@ -1,0 +1,31 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+
+# Virtualenvs
+.env
+.venv
+env/
+venv/
+
+# Editor / OS
+.vscode/
+.idea/
+.DS_Store
+*.swp
+
+# Data / output
+data/*
+!data/.gitkeep
+recv_*.bin
+big.bin
+
+# Logs
+*.log
+
+# distribution
+build/
+dist/
+*.egg-info/
